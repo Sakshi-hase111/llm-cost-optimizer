@@ -1,12 +1,26 @@
+
 name: CI
+
 on: [push, pull_request]
+
 jobs:
   check:
     runs-on: ubuntu-latest
+
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+      SUPABASE_SERVICE_ROLE_KEY: ci-placeholder-key-not-a-secret
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+      RESEND_API_KEY: re_ci_placeholder
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
-        with: {node-version: 20, cache: npm}
+        with:
+          node-version: 22
+          cache: npm
+
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
