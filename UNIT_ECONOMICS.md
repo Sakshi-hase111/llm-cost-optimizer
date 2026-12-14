@@ -1,0 +1,2 @@
+# Unit Economics
+Use explicit assumptions rather than presenting unsupported facts. Example model to replace with researched inputs: assume an annual contract value of $24,000 and gross margin of 60%, giving $14,400 annual gross profit per converted customer. If sales and marketing cost $3,000 per acquired customer, payback is about 2.5 months on gross profit. Calculate report-to-call and call-to-customer conversion rates from an explicit funnel. Show the arithmetic and test whether the assumptions could plausibly support $1M ARR in 18 months.
